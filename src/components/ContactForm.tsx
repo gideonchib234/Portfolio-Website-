@@ -31,9 +31,13 @@ export default function ContactForm(){
     setSubmitting(true)
     setSuccess(null)
     try{
-      // No backend in this starter. In production, POST to an API endpoint here.
-      await new Promise(res => setTimeout(res, 700))
-      setSuccess('Message sent — I will reply at gideonchib234@gmail.com')
+      const resp = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(form),
+      })
+      if (!resp.ok) throw new Error('Failed')
+      setSuccess('Message sent — thank you!')
       setForm(initial)
     }catch(err){
       setSuccess('Failed to send message. Please email gideonchib234@gmail.com')
