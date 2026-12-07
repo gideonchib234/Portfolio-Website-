@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="jambay-bg" x1="30" y1="20" x2="770" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5EDFF"/>
+      <stop offset="1" stop-color="#E9E0FF"/>
+    </linearGradient>
+    <linearGradient id="jambay-feature" x1="250" y1="100" x2="680" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7554D8"/>
+      <stop offset="1" stop-color="#5035A7"/>
+    </linearGradient>
+    <filter id="jambay-shadow" x="30" y="12" width="740" height="476" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="13"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.22 0 0 0 0 0.14 0 0 0 0 0.40 0 0 0 0.14 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="24" fill="url(#jambay-bg)"/>
+  <circle cx="722" cy="72" r="52" fill="#DDD1FA"/>
+  <circle cx="73" cy="438" r="68" fill="#E3D9F7"/>
+  <g filter="url(#jambay-shadow)">
+    <rect x="57" y="37" width="686" height="420" rx="19" fill="#fff"/>
+    <path d="M76 37h143v420H76a19 19 0 0 1-19-19V56a19 19 0 0 1 19-19Z" fill="#FBF9FE"/>
+    <path d="M219 37v420" stroke="#EEE9F5"/>
+
+    <circle cx="92" cy="74" r="15" fill="#5B3BB2"/>
+    <path d="M87 82V67l5 4 5-4v15" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+    <text x="115" y="80" fill="#31264B" font-family="Arial, sans-serif" font-size="16" font-weight="700">jambay</text>
+
+    <rect x="77" y="112" width="123" height="34" rx="9" fill="#F0EBFB"/>
+    <circle cx="94" cy="129" r="4" fill="#7658CA"/>
+    <text x="106" y="133" fill="#6048A5" font-family="Arial, sans-serif" font-size="10" font-weight="700">Discover</text>
+    <circle cx="94" cy="173" r="4" fill="#A9A1B5"/>
+    <text x="106" y="177" fill="#7D7589" font-family="Arial, sans-serif" font-size="10">My tickets</text>
+    <circle cx="94" cy="213" r="4" fill="#A9A1B5"/>
+    <text x="106" y="217" fill="#7D7589" font-family="Arial, sans-serif" font-size="10">Treats</text>
+    <path d="M78 246h118" stroke="#EEE9F3"/>
+    <text x="80" y="273" fill="#A39BAC" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="1">YOUR ACCOUNT</text>
+    <circle cx="94" cy="298" r="4" fill="#A9A1B5"/>
+    <text x="106" y="302" fill="#7D7589" font-family="Arial, sans-serif" font-size="10">Profile</text>
+    <rect x="78" y="402" width="120" height="36" rx="10" fill="#F0EBFB"/>
+    <circle cx="96" cy="420" r="10" fill="#DDD4F4"/>
+    <circle cx="96" cy="417" r="3" fill="#7658CA"/>
+    <path d="M90 425c1-4 11-4 12 0" stroke="#7658CA" stroke-linecap="round" stroke-width="1.2"/>
+    <text x="112" y="418" fill="#51456F" font-family="Arial, sans-serif" font-size="8" font-weight="700">EVENT GOER</text>
+    <text x="112" y="429" fill="#9A91A9" font-family="Arial, sans-serif" font-size="7">Ready for tonight</text>
+
+    <text x="246" y="75" fill="#8C819E" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1">MAKE IT A NIGHT TO REMEMBER</text>
+    <text x="246" y="105" fill="#312746" font-family="Arial, sans-serif" font-size="22" font-weight="700">Your next great night</text>
+    <text x="246" y="132" fill="#684BB9" font-family="Arial, sans-serif" font-size="22" font-weight="700">starts right here.</text>
+    <circle cx="693" cy="74" r="16" fill="#F3EFFA"/>
+    <path d="M688 74h10m-5-5v10" stroke="#765BC5" stroke-linecap="round" stroke-width="1.5"/>
+
+    <rect x="246" y="148" width="443" height="43" rx="10" fill="#FBFAFD" stroke="#EDE9F3"/>
+    <circle cx="266" cy="169" r="5" stroke="#9589A6" stroke-width="1.3"/>
+    <path d="m270 173 4 4" stroke="#9589A6" stroke-linecap="round" stroke-width="1.3"/>
+    <text x="283" y="173" fill="#9B92A7" font-family="Arial, sans-serif" font-size="9">Search events, artists, or venues</text>
+    <rect x="601" y="156" width="76" height="27" rx="7" fill="#6749BB"/>
+    <text x="621" y="173" fill="#fff" font-family="Arial, sans-serif" font-size="9" font-weight="700">Explore</text>
+
+    <rect x="246" y="205" width="443" height="103" rx="11" fill="url(#jambay-feature)"/>
+    <circle cx="640" cy="215" r="61" fill="#fff" fill-opacity=".08"/>
+    <circle cx="658" cy="286" r="43" fill="#fff" fill-opacity=".07"/>
+    <text x="263" y="229" fill="#E0D7FF" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing=".8">FEATURED EVENT</text>
+    <text x="263" y="254" fill="#fff" font-family="Arial, sans-serif" font-size="17" font-weight="700">The City Lights Festival</text>
+    <circle cx="268" cy="275" r="4" stroke="#E9E2FF" stroke-width="1.1"/>
+    <path d="M268 273v3l2 1" stroke="#E9E2FF" stroke-linecap="round" stroke-width="1"/>
+    <text x="279" y="278" fill="#E9E2FF" font-family="Arial, sans-serif" font-size="8">Friday, 8:00 PM</text>
+    <path d="M376 271c0 5-6 10-6 10s-6-5-6-10a6 6 0 1 1 12 0Z" stroke="#E9E2FF" stroke-linejoin="round" stroke-width="1"/>
+    <circle cx="370" cy="271" r="2" stroke="#E9E2FF" stroke-width="1"/>
+    <text x="383" y="278" fill="#E9E2FF" font-family="Arial, sans-serif" font-size="8">Downtown Arena</text>
+    <rect x="566" y="258" width="104" height="30" rx="8" fill="#fff"/>
+    <text x="584" y="277" fill="#6043B0" font-family="Arial, sans-serif" font-size="8" font-weight="700">Get tickets</text>
+    <path d="M646 273h9m-4-4 4 4-4 4" stroke="#6043B0" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+
+    <text x="247" y="333" fill="#3D3150" font-family="Arial, sans-serif" font-size="11" font-weight="700">Make the most of the event</text>
+    <text x="622" y="333" fill="#8068C1" font-family="Arial, sans-serif" font-size="8" font-weight="700">SEE ALL</text>
+    <rect x="246" y="345" width="211" height="78" rx="10" fill="#FCFAFE" stroke="#EEEAF5"/>
+    <rect x="256" y="355" width="56" height="57" rx="8" fill="#F5DCCD"/>
+    <circle cx="284" cy="383" r="18" fill="#FFF6E9"/>
+    <path d="M273 384c0-7 5-12 11-12s11 5 11 12v4h-22v-4Z" fill="#C96F54"/>
+    <path d="M276 377c4-5 12-5 16 0" stroke="#F0B895" stroke-linecap="round" stroke-width="2"/>
+    <text x="321" y="367" fill="#A295A9" font-family="Arial, sans-serif" font-size="7" font-weight="700" letter-spacing=".4">DURING THE SHOW</text>
+    <text x="321" y="384" fill="#463A53" font-family="Arial, sans-serif" font-size="9" font-weight="700">Sweet treats</text>
+    <text x="321" y="400" fill="#877B91" font-family="Arial, sans-serif" font-size="8">Order confectioneries</text>
+    <circle cx="438" cy="384" r="9" fill="#F0EBFB"/>
+    <path d="M434 384h8m-4-4v8" stroke="#7558C2" stroke-linecap="round" stroke-width="1.2"/>
+
+    <rect x="469" y="345" width="220" height="78" rx="10" fill="#FCFAFE" stroke="#EEEAF5"/>
+    <rect x="479" y="355" width="56" height="57" rx="8" fill="#E5DCF5"/>
+    <rect x="490" y="368" width="34" height="28" rx="4" fill="#7254C6"/>
+    <path d="M495 368v-5h24v5m-17 8h10m-5-5v10" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"/>
+    <text x="544" y="367" fill="#A295A9" font-family="Arial, sans-serif" font-size="7" font-weight="700" letter-spacing=".4">READY WHEN YOU ARE</text>
+    <text x="544" y="384" fill="#463A53" font-family="Arial, sans-serif" font-size="9" font-weight="700">Your event ticket</text>
+    <text x="544" y="400" fill="#877B91" font-family="Arial, sans-serif" font-size="8">Book ahead with Jambay</text>
+    <circle cx="671" cy="384" r="9" fill="#F0EBFB"/>
+    <path d="M667 384h8m-4-4v8" stroke="#7558C2" stroke-linecap="round" stroke-width="1.2"/>
+
+    <rect x="246" y="432" width="443" height="12" rx="6" fill="#F0EBFA"/>
+    <rect x="246" y="432" width="166" height="12" rx="6" fill="#8669D3"/>
+    <text x="421" y="441" fill="#7E718E" font-family="Arial, sans-serif" font-size="7" font-weight="600">Tickets, treats, all in one place</text>
+  </g>
+</svg>

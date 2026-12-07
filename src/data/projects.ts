@@ -13,18 +13,46 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: 'belleful',
-    name: 'Belleful',
-    tagline: 'A web app for buying and selling food',
+    slug: 'genderize-api',
+    name: 'Genderize API',
+    tagline: 'A Node.js backend for name-based gender estimates',
     description:
-      'Belleful is a food marketplace web app that brings food listings and purchasing together in one convenient place.',
-    tech: [],
-    features: ['Browse food listings', 'Discover food to buy', 'Sell food online'],
+      'A backend API built with Node.js that integrates the Genderize service to return a gender estimate from a name. Results are probabilistic and should not be treated as verified gender identity.',
+    tech: ['Node.js', 'Genderize API'],
+    features: ['Name-based estimate lookup', 'External API integration', 'Structured backend response'],
     contribution:
-      'Created Belleful as a web application for the sale of food.',
+      'Built a Node.js backend and integrated the Genderize API to provide name-based gender estimates.',
     github: '',
     demo: '',
-    image: '/project-belleful.svg'
+    image: '/project-genderize-api.svg'
+  },
+  {
+    slug: 'skillraft',
+    name: 'Skillraft',
+    tagline: 'A job platform for tech founders and job seekers',
+    description:
+      'Skillraft connects technology founders looking for employees with tech job seekers exploring both paid roles and volunteer opportunities.',
+    tech: [],
+    features: ['Founder-to-candidate hiring', 'Paid technology roles', 'Volunteer opportunities'],
+    contribution:
+      'Built Skillraft for Softspire Technologies, connecting technology founders looking for employees with job seekers exploring paid roles and volunteer opportunities.',
+    github: 'https://github.com/vector-360/Skillraft-frontend.git',
+    demo: '',
+    image: '/project-skillraft.svg'
+  },
+  {
+    slug: 'jambay',
+    name: 'Jambay',
+    tagline: 'An event app for tickets, treats, and great nights out',
+    description:
+      'Jambay brings event ticket booking and confectionery purchases together, so attendees can plan their event and buy treats while they are there.',
+    tech: [],
+    features: ['Discover events', 'Book event tickets', 'Buy confectioneries during an event'],
+    contribution:
+      'Built the backend for Jambay, an event app for ticket booking and confectionery purchases during events.',
+    github: 'https://github.com/HarlabE/Jambay-Backend.git',
+    demo: '',
+    image: '/project-jambay.svg'
   },
   {
     slug: 'chopbeta',
@@ -36,7 +64,7 @@ export const projects: Project[] = [
     features: ['Student-focused meal planning'],
     contribution:
       'Built with Next.js, Node.js, MongoDB, and Tailwind CSS.',
-    github: '',
+    github: 'https://github.com/ASAP-GroupHQ/Chopbeta_FE.git',
     demo: '',
     image: '/project-chopbeta.svg'
   },
@@ -50,7 +78,7 @@ export const projects: Project[] = [
     features: ['Expense tracking', 'Transfers', 'Virtual cards', 'Transaction history'],
     contribution:
       'Full-stack implementation: React/Next.js frontend, REST API with Express, and MongoDB data modeling.',
-    github: '',
+    github: 'https://github.com/gideonchib234/paypoint.git',
     demo: '',
     image: '/project-paypoint.svg'
   },
@@ -64,7 +92,7 @@ export const projects: Project[] = [
     features: ['Job search', 'Profiles', 'Application management', 'Job posting'],
     contribution:
       'Implemented frontend components, backend APIs, and application workflows for job application lifecycle.',
-    github: '',
+    github: 'https://github.com/gideonchib234/Hiresphere-.git',
     demo: '',
     image: '/project-hiresphere.svg'
   }
