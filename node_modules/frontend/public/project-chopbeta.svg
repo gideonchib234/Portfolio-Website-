@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="background" x1="58" y1="30" x2="744" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3F6EC"/>
+      <stop offset="1" stop-color="#E4EDDA"/>
+    </linearGradient>
+    <linearGradient id="meal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D6E8C2"/>
+      <stop offset="1" stop-color="#B9D99B"/>
+    </linearGradient>
+    <filter id="shadow" x="30" y="12" width="740" height="476" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="13"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.16 0 0 0 0 0.24 0 0 0 0 0.16 0 0 0 0.12 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="24" fill="url(#background)"/>
+  <circle cx="716" cy="73" r="52" fill="#D9E7C8"/>
+  <circle cx="77" cy="436" r="68" fill="#E0EACF"/>
+  <g filter="url(#shadow)">
+    <rect x="57" y="37" width="686" height="420" rx="19" fill="#fff"/>
+    <path d="M76 37h143v420H76a19 19 0 0 1-19-19V56a19 19 0 0 1 19-19Z" fill="#F8FAF5"/>
+    <path d="M219 37v420" stroke="#E9EEE5"/>
+
+    <circle cx="91" cy="74" r="15" fill="#243A2D"/>
+    <path d="M85 76.5c2.4-5.8 8.6-8.5 13.4-6.7-1 6-5.9 10.1-13.4 9.7" fill="#C5E99A"/>
+    <text x="114" y="78" fill="#243A2D" font-family="Arial, sans-serif" font-size="16" font-weight="700">chopbeta</text>
+
+    <rect x="78" y="115" width="118" height="33" rx="9" fill="#EAF2E3"/>
+    <circle cx="95" cy="131" r="4" fill="#638A48"/>
+    <text x="107" y="135" fill="#46613B" font-family="Arial, sans-serif" font-size="10" font-weight="700">Meal planner</text>
+    <circle cx="95" cy="173" r="4" fill="#A2ADA0"/>
+    <text x="107" y="177" fill="#778176" font-family="Arial, sans-serif" font-size="10">My week</text>
+    <circle cx="95" cy="213" r="4" fill="#A2ADA0"/>
+    <text x="107" y="217" fill="#778176" font-family="Arial, sans-serif" font-size="10">Saved ideas</text>
+    <path d="M78 247h118" stroke="#E6EBE1"/>
+    <text x="80" y="274" fill="#9AA397" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="1.2">YOUR SPACE</text>
+    <circle cx="95" cy="298" r="4" fill="#A2ADA0"/>
+    <text x="107" y="302" fill="#778176" font-family="Arial, sans-serif" font-size="10">Preferences</text>
+    <rect x="79" y="402" width="118" height="36" rx="10" fill="#EDF3E8"/>
+    <circle cx="97" cy="420" r="10" fill="#D3E5C5"/>
+    <path d="M93 421c1-4 5-6 8-5-.5 4-4 6-8 5Z" fill="#638A48"/>
+    <text x="113" y="418" fill="#40533D" font-family="Arial, sans-serif" font-size="8" font-weight="700">STUDENT</text>
+    <text x="113" y="429" fill="#8A9585" font-family="Arial, sans-serif" font-size="7">Your weekly plan</text>
+
+    <text x="247" y="78" fill="#7B8978" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.1">YOUR WEEK, AT A GLANCE</text>
+    <text x="247" y="109" fill="#23352A" font-family="Arial, sans-serif" font-size="23" font-weight="700">Plan meals,</text>
+    <text x="247" y="137" fill="#638A48" font-family="Arial, sans-serif" font-size="23" font-weight="700">make room for life.</text>
+    <circle cx="692" cy="81" r="17" fill="#F1F5EC"/>
+    <path d="M687 81h10m-5-5v10" stroke="#6D865D" stroke-linecap="round" stroke-width="1.6"/>
+
+    <rect x="247" y="158" width="454" height="48" rx="11" fill="#F8FAF5"/>
+    <text x="264" y="177" fill="#9AA397" font-family="Arial, sans-serif" font-size="8" font-weight="700">MON</text>
+    <text x="268" y="194" fill="#344638" font-family="Arial, sans-serif" font-size="11" font-weight="700">12</text>
+    <rect x="322" y="165" width="44" height="34" rx="9" fill="#2B4433"/>
+    <text x="334" y="178" fill="#C6E89B" font-family="Arial, sans-serif" font-size="7" font-weight="700">TUE</text>
+    <text x="338" y="192" fill="#fff" font-family="Arial, sans-serif" font-size="10" font-weight="700">13</text>
+    <text x="393" y="177" fill="#9AA397" font-family="Arial, sans-serif" font-size="8" font-weight="700">WED</text>
+    <text x="398" y="194" fill="#344638" font-family="Arial, sans-serif" font-size="11" font-weight="700">14</text>
+    <text x="458" y="177" fill="#9AA397" font-family="Arial, sans-serif" font-size="8" font-weight="700">THU</text>
+    <text x="463" y="194" fill="#344638" font-family="Arial, sans-serif" font-size="11" font-weight="700">15</text>
+    <text x="524" y="177" fill="#9AA397" font-family="Arial, sans-serif" font-size="8" font-weight="700">FRI</text>
+    <text x="529" y="194" fill="#344638" font-family="Arial, sans-serif" font-size="11" font-weight="700">16</text>
+    <text x="590" y="177" fill="#9AA397" font-family="Arial, sans-serif" font-size="8" font-weight="700">SAT</text>
+    <text x="595" y="194" fill="#344638" font-family="Arial, sans-serif" font-size="11" font-weight="700">17</text>
+    <text x="656" y="177" fill="#9AA397" font-family="Arial, sans-serif" font-size="8" font-weight="700">SUN</text>
+    <text x="661" y="194" fill="#344638" font-family="Arial, sans-serif" font-size="11" font-weight="700">18</text>
+
+    <text x="247" y="235" fill="#334639" font-family="Arial, sans-serif" font-size="12" font-weight="700">Tuesday’s plan</text>
+    <text x="636" y="235" fill="#78946A" font-family="Arial, sans-serif" font-size="8" font-weight="700">3 MEALS</text>
+
+    <rect x="247" y="249" width="214" height="151" rx="12" fill="#F7F9F4"/>
+    <rect x="258" y="260" width="192" height="82" rx="9" fill="url(#meal)"/>
+    <circle cx="355" cy="301" r="31" fill="#F8F5E9"/>
+    <circle cx="355" cy="301" r="24" fill="#D8E9BB"/>
+    <ellipse cx="355" cy="302" rx="17" ry="12" fill="#F0D98F"/>
+    <circle cx="346" cy="296" r="4" fill="#83A95D"/>
+    <circle cx="365" cy="307" r="4" fill="#D47C55"/>
+    <circle cx="363" cy="294" r="3" fill="#86A65C"/>
+    <text x="269" y="361" fill="#97A091" font-family="Arial, sans-serif" font-size="7" font-weight="700" letter-spacing=".7">BREAKFAST</text>
+    <text x="269" y="379" fill="#344638" font-family="Arial, sans-serif" font-size="11" font-weight="700">Easy morning bowl</text>
+    <circle cx="433" cy="370" r="10" fill="#E9F0E3"/>
+    <path d="M429 370h8m-4-4v8" stroke="#6D865D" stroke-linecap="round" stroke-width="1.2"/>
+
+    <rect x="475" y="249" width="214" height="151" rx="12" fill="#F7F9F4"/>
+    <rect x="486" y="260" width="192" height="82" rx="9" fill="#F2DFCA"/>
+    <circle cx="583" cy="301" r="31" fill="#FFF8EC"/>
+    <circle cx="583" cy="301" r="24" fill="#E5C68B"/>
+    <ellipse cx="583" cy="302" rx="16" ry="12" fill="#8EA85E"/>
+    <circle cx="573" cy="296" r="4" fill="#D87F59"/>
+    <circle cx="592" cy="307" r="4" fill="#7B9D53"/>
+    <circle cx="591" cy="294" r="3" fill="#C6A348"/>
+    <text x="497" y="361" fill="#97A091" font-family="Arial, sans-serif" font-size="7" font-weight="700" letter-spacing=".7">LUNCH</text>
+    <text x="497" y="379" fill="#344638" font-family="Arial, sans-serif" font-size="11" font-weight="700">Colorful veggie bowl</text>
+    <circle cx="661" cy="370" r="10" fill="#E9F0E3"/>
+    <path d="M657 370h8m-4-4v8" stroke="#6D865D" stroke-linecap="round" stroke-width="1.2"/>
+
+    <rect x="247" y="411" width="442" height="27" rx="8" fill="#EEF4E8"/>
+    <circle cx="263" cy="424" r="4" fill="#8BAE69"/>
+    <text x="274" y="427" fill="#64775C" font-family="Arial, sans-serif" font-size="8" font-weight="600">A little structure for a busy week</text>
+    <text x="633" y="427" fill="#78946A" font-family="Arial, sans-serif" font-size="8" font-weight="700">CHOPBETA</text>
+  </g>
+</svg>

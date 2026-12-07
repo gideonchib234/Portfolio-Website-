@@ -6,7 +6,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@sendgrid/mail": "^8.8.0"
+    "@sendgrid/mail": "^8.1.6"
   },
   "devDependencies": {
     "@types/node": "^20.14.9",
