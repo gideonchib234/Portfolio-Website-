@@ -10,7 +10,7 @@ A portfolio monorepo split into `frontend/` and `backend/`. The React, TypeScrip
 - Dedicated Home, About, Projects, Skills, Experience, and Contact pages
 - Persistent light/dark theme switch
 - Responsive, mobile-first layout and accessible components
-- Resume download link wired to `public/resume.pdf` (replace with your file)
+- Resume download link wired to `frontend/public/resume.pdf`
 
  ## Local Setup
 
@@ -49,7 +49,7 @@ npm run preview
 
 ### Wire contact form to email (Vercel + SendGrid example)
 
-The Vercel serverless function at `backend/api/contact.ts` uses SendGrid to route incoming messages to your email. Deploy `backend/` as a Vercel project with its root directory set to `backend`, and deploy `frontend/` separately with its root directory set to `frontend`. Configure:
+The Vercel serverless function at `backend/api/contact.ts` uses SendGrid to route incoming messages to your email. Deploy `backend/` as a Vercel project with its root directory set to `backend`, and deploy `frontend/` separately with its root directory set to `frontend`. Configure these variables on the backend deployment:
 
 1. Add SendGrid API key and emails as environment variables in Vercel (or your hosting platform):
 
@@ -75,7 +75,7 @@ Set `VITE_API_BASE_URL` in the frontend deployment to the backend deployment URL
 ## Next steps (recommended)
 
 1. Replace placeholders and add real project screenshots and results.
-2. Wire the contact form to a serverless endpoint to accept messages.
+2. Set the frontend and backend deployment environment variables.
 3. Tailor SEO meta tags in `frontend/index.html` and add structured data for better recruiter visibility.
 
 ---
