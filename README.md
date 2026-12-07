@@ -1,11 +1,12 @@
- # Ugwu Gideon — MERN Stack Portfolio
+# Ugwu Gideon — Full-Stack Portfolio
 
- A modern, recruiter-focused portfolio website for a full-stack developer. Built with Vite, React, TypeScript and Tailwind CSS, it presents each portfolio section on its own page and supports light and dark themes.
+A portfolio monorepo split into `frontend/` and `backend/`. The React, TypeScript, Vite, and Tailwind app lives in `frontend/`; the contact serverless function lives in `backend/api/`.
 
  ## Features
 
-- React 18 + TypeScript with Vite for fast local development
+- React 18 + TypeScript with Vite in `frontend/`
 - Tailwind CSS for responsive styling
+- Vercel serverless contact API in `backend/`
 - Dedicated Home, About, Projects, Skills, Experience, and Contact pages
 - Persistent light/dark theme switch
 - Responsive, mobile-first layout and accessible components
@@ -13,7 +14,7 @@
 
  ## Local Setup
 
-1. Install dependencies
+1. Install both workspace dependencies from the repository root
 
 ```bash
 npm install
@@ -41,14 +42,14 @@ npm run preview
 
 ## Development notes
 
-- Replace content in `src/data/projects.ts` with current project details, real screenshots (place under `public/`) and links to demos / GitHub.
-- Add each project's repository URL in its `github` field and its deployed site URL in `demo`; those links appear on the project card and case-study page when set.
-- Put your resume PDF at `public/resume.pdf` to enable the download button in the nav and resume section.
-- The contact form is currently a client-side placeholder. To receive messages, add a server endpoint (Netlify/Vercel function or small Express/Serverless API) and update `src/components/ContactForm.tsx` to `POST` to that endpoint.
+- Replace content in `frontend/src/data/projects.ts` with current project details and links.
+- Add each project's repository URL in its `github` field and deployed site URL in `demo`; those links appear on the project card and case-study page when set.
+- Put your resume PDF and project images in `frontend/public/`.
+- The contact form posts to `/api/contact` by default. When frontend and backend are deployed separately, set `VITE_API_BASE_URL` in the frontend deployment to the backend's base URL.
 
 ### Wire contact form to email (Vercel + SendGrid example)
 
-This project includes a sample Vercel serverless function at `api/contact.ts` that uses SendGrid to route incoming messages to your email. To enable it:
+The Vercel serverless function at `backend/api/contact.ts` uses SendGrid to route incoming messages to your email. Deploy `backend/` as a Vercel project with its root directory set to `backend`, and deploy `frontend/` separately with its root directory set to `frontend`. Configure:
 
 1. Add SendGrid API key and emails as environment variables in Vercel (or your hosting platform):
 
@@ -56,17 +57,14 @@ This project includes a sample Vercel serverless function at `api/contact.ts` th
 SENDGRID_API_KEY=<<your-sendgrid-api-key>>
 CONTACT_TO_EMAIL=your.email@example.com
 SENDGRID_FROM_EMAIL=no-reply@yourdomain.com
+FRONTEND_ORIGIN=https://your-frontend-domain.example
 ```
 
-2. Deploy to Vercel (or adapt function for Netlify). The function expects a JSON POST with `{ name, email, message }` from the front-end.
-
-3. The front-end already posts to `/api/contact`; no additional client changes are needed.
-
-If you prefer SMTP, Nodemailer or another provider, tell me which service and I will provide an implementation and environment instructions.
+Set `VITE_API_BASE_URL` in the frontend deployment to the backend deployment URL. The function expects a JSON POST with `{ name, email, message }`.
 
 ## Type checking & formatting
 
-- Type-check: `npx tsc --noEmit`
+- Type-check both workspaces: `npm run typecheck`
 - Lint/format: configure and run your preferred tools (Prettier/ESLint) if desired.
 
 ## Git workflow suggestions
@@ -78,6 +76,6 @@ If you prefer SMTP, Nodemailer or another provider, tell me which service and I 
 
 1. Replace placeholders and add real project screenshots and results.
 2. Wire the contact form to a serverless endpoint to accept messages.
-3. Tailor SEO meta tags in `index.html` and add structured data for better recruiter visibility.
+3. Tailor SEO meta tags in `frontend/index.html` and add structured data for better recruiter visibility.
 
 ---

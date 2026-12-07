@@ -13,7 +13,7 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: 'genderize-api',
+    slug: 'Genderize API',
     name: 'Genderize API',
     tagline: 'A Node.js backend for name-based gender estimates',
     description:
@@ -27,7 +27,7 @@ export const projects: Project[] = [
     image: '/project-genderize-api.svg'
   },
   {
-    slug: 'skillraft',
+    slug: 'Skillraft',
     name: 'Skillraft',
     tagline: 'A job platform for tech founders and job seekers',
     description:
@@ -41,7 +41,7 @@ export const projects: Project[] = [
     image: '/project-skillraft.svg'
   },
   {
-    slug: 'jambay',
+    slug: 'Jambay',
     name: 'Jambay',
     tagline: 'An event app for tickets, treats, and great nights out',
     description:
@@ -55,7 +55,7 @@ export const projects: Project[] = [
     image: '/project-jambay.svg'
   },
   {
-    slug: 'chopbeta',
+    slug: 'Chopbeta',
     name: 'Chopbeta',
     tagline: 'A meal planner made for student life',
     description:
@@ -65,7 +65,7 @@ export const projects: Project[] = [
     contribution:
       'Built with Next.js, Node.js, MongoDB, and Tailwind CSS.',
     github: 'https://github.com/ASAP-GroupHQ/Chopbeta_FE.git',
-    demo: '',
+    demo: 'https://chopbeta-fe.vercel.app/',
     image: '/project-chopbeta.svg'
   },
   {
@@ -93,7 +93,7 @@ export const projects: Project[] = [
     contribution:
       'Implemented frontend components, backend APIs, and application workflows for job application lifecycle.',
     github: 'https://github.com/gideonchib234/Hiresphere-.git',
-    demo: '',
+    demo: 'https://hiresphere-jenw.vercel.app/',
     image: '/project-hiresphere.svg'
   }
 ]

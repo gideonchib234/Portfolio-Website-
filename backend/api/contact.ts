@@ -5,6 +5,25 @@ import sendgrid from '@sendgrid/mail'
 sendgrid.setApiKey(process.env.SENDGRID_API_KEY || '')
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
+  const frontendOrigin = process.env.FRONTEND_ORIGIN
+  const origin = req.headers.origin
+
+  if (frontendOrigin && origin === frontendOrigin) {
+    res.setHeader('Access-Control-Allow-Origin', frontendOrigin)
+    res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS')
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type')
+    res.setHeader('Vary', 'Origin')
+  }
+
+  if (req.method === 'OPTIONS') {
+    if (frontendOrigin && origin !== frontendOrigin) return res.status(403).end()
+    return res.status(204).end()
+  }
+
+  if (frontendOrigin && origin && origin !== frontendOrigin) {
+    return res.status(403).json({ error: 'Origin not allowed' })
+  }
+
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' })
 
   const { name, email, message } = req.body || {}

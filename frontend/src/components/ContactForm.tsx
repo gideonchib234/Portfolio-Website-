@@ -31,7 +31,8 @@ export default function ContactForm(){
     setSubmitting(true)
     setSuccess(null)
     try{
-      const resp = await fetch('/api/contact', {
+      const apiBaseUrl = import.meta.env.VITE_API_BASE_URL?.replace(/\/+$/, '') ?? ''
+      const resp = await fetch(`${apiBaseUrl}/api/contact`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(form),
