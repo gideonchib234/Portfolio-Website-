@@ -1,16 +1,15 @@
-import React from 'react'
-import { Routes, Route } from 'react-router-dom'
+import { Navigate, Route, Routes } from 'react-router-dom'
+import About from './pages/About'
+import ContactPage from './pages/ContactPage'
+import ExperiencePage from './pages/ExperiencePage'
 import Home from './pages/Home'
 import ProjectCase from './pages/ProjectCase'
-import About from './pages/About'
-import SkillsPage from './pages/SkillsPage'
 import ProjectsPage from './pages/ProjectsPage'
-import ExperiencePage from './pages/ExperiencePage'
-import ContactPage from './pages/ContactPage'
+import SkillsPage from './pages/SkillsPage'
 
 export default function App() {
   return (
-    <div className="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 min-h-screen transition-colors">
+    <div className="site-shell">
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -19,6 +18,7 @@ export default function App() {
         <Route path="/projects/:slug" element={<ProjectCase />} />
         <Route path="/experience" element={<ExperiencePage />} />
         <Route path="/contact" element={<ContactPage />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </div>
   )

@@ -21,15 +21,45 @@ const items = [
 
 export default function WhyWorkWithMe(){
   return (
-    <section id="about" className="container mx-auto px-6 py-12">
-      <h2 className="text-xl font-semibold">Why Work With Me</h2>
-      <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+    <section id="about" className="about-section">
+      <div className="content-width about-layout">
+        <div className="section-intro">
+          <p className="eyebrow">A little about me</p>
+          <h2>Good work starts with understanding the <span>why.</span></h2>
+        </div>
+        <div className="about-copy">
+          <p>
+            I enjoy building products that feel simple on the surface and work
+            thoughtfully underneath. I bring a product mindset to full-stack
+            development—careful with the details, curious about the problem,
+            and focused on making the result genuinely useful.
+          </p>
+          <p>
+            From responsive React interfaces to dependable APIs and data models,
+            I like connecting every part of the experience into one coherent whole.
+          </p>
+        </div>
+      </div>
+      <div className="content-width value-grid">
         {items.map(i=> (
-          <div key={i.title} className="p-4 border rounded-md bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-800">
-            <h3 className="font-medium">{i.title}</h3>
-            <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">{i.desc}</p>
-          </div>
+          <article key={i.title} className="value-card">
+            <span className="value-index">0{items.indexOf(i) + 1}</span>
+            <h3>{i.title}</h3>
+            <p>{i.desc}</p>
+          </article>
         ))}
+      </div>
+      <div className="content-width learning-note">
+        <div>
+          <p className="eyebrow">How I keep learning</p>
+          <h2>Curiosity is part of the craft.</h2>
+        </div>
+        <p>
+          When I meet an unfamiliar concept, I like to take it apart through
+          small experiments and compare the results. I keep track of the
+          questions that remain, then revisit them after using the technique
+          in a real feature.
+        </p>
       </div>
     </section>
   )

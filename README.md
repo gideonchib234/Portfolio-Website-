@@ -1,19 +1,13 @@
  # Ugwu Gideon — MERN Stack Portfolio
 
- A modern, recruiter-focused portfolio website for a MERN-stack developer. Built with Vite, React, TypeScript and Tailwind CSS, this project showcases projects, skills, experience, and an easy way for recruiters to contact you.
+ A modern, recruiter-focused portfolio website for a full-stack developer. Built with Vite, React, TypeScript and Tailwind CSS, it presents each portfolio section on its own page and supports light and dark themes.
 
  ## Features
 
 - React 18 + TypeScript with Vite for fast local development
-- Tailwind CSS (dark mode via `class`) for rapid, accessible UIs
-- Client-side routing with `react-router-dom` and dedicated pages:
-	- `/` — Home (hero, highlights, featured projects)
-	- `/about` — About
-	- `/skills` — Skills
-	- `/projects` — Projects list
-	- `/projects/:slug` — Project case study
-	- `/experience` — Experience
-	- `/contact` — Contact form
+- Tailwind CSS for responsive styling
+- Dedicated Home, About, Projects, Skills, Experience, and Contact pages
+- Persistent light/dark theme switch
 - Responsive, mobile-first layout and accessible components
 - Resume download link wired to `public/resume.pdf` (replace with your file)
 
@@ -47,7 +41,8 @@ npm run preview
 
 ## Development notes
 
-- Replace placeholder content in `src/data/projects.ts` and project case studies under `src/pages/ProjectCase.tsx` with real metrics, screenshots (place under `public/`) and links to demos / GitHub.
+- Replace content in `src/data/projects.ts` with current project details, real screenshots (place under `public/`) and links to demos / GitHub.
+- Add each project's repository URL in its `github` field and its deployed site URL in `demo`; those links appear on the project card and case-study page when set.
 - Put your resume PDF at `public/resume.pdf` to enable the download button in the nav and resume section.
 - The contact form is currently a client-side placeholder. To receive messages, add a server endpoint (Netlify/Vercel function or small Express/Serverless API) and update `src/components/ContactForm.tsx` to `POST` to that endpoint.
 

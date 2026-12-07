@@ -1,6 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
-  <rect width="100%" height="100%" fill="#f8fafc"/>
-  <text x="40" y="60" font-family="sans-serif" font-size="32" fill="#111827">Hiresphere — Job Portal</text>
-  <rect x="40" y="90" width="720" height="300" fill="#ffffff" stroke="#e5e7eb"/>
-  <text x="60" y="140" font-size="14" fill="#374151">Search • Profiles • Applications</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="hire-bg" x1="48" y1="22" x2="752" y2="478" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3EEFF"/>
+      <stop offset="1" stop-color="#E7DFFF"/>
+    </linearGradient>
+    <linearGradient id="hire-purple" x1="270" y1="150" x2="690" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8D70E9"/>
+      <stop offset="1" stop-color="#6849C7"/>
+    </linearGradient>
+    <filter id="hire-shadow" x="30" y="12" width="740" height="476" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="13"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.24 0 0 0 0 0.16 0 0 0 0 0.43 0 0 0 0.14 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="24" fill="url(#hire-bg)"/>
+  <circle cx="722" cy="77" r="54" fill="#DED4FA"/>
+  <circle cx="77" cy="430" r="70" fill="#E1D9F6"/>
+  <g filter="url(#hire-shadow)">
+    <rect x="57" y="37" width="686" height="420" rx="19" fill="#fff"/>
+    <path d="M76 37h143v420H76a19 19 0 0 1-19-19V56a19 19 0 0 1 19-19Z" fill="#FAF9FE"/>
+    <path d="M219 37v420" stroke="#EEEAF7"/>
+
+    <rect x="79" y="61" width="28" height="28" rx="9" fill="#7658D4"/>
+    <circle cx="90" cy="75" r="6" stroke="#fff" stroke-width="1.5"/>
+    <path d="M94.5 79.5 99 84" stroke="#fff" stroke-linecap="round" stroke-width="1.5"/>
+    <text x="116" y="80" fill="#30264A" font-family="Arial, sans-serif" font-size="16" font-weight="700">Hiresphere</text>
+
+    <rect x="76" y="112" width="124" height="34" rx="9" fill="#F0ECFB"/>
+    <circle cx="93" cy="129" r="4" fill="#785BD3"/>
+    <text x="105" y="133" fill="#6249B0" font-family="Arial, sans-serif" font-size="10" font-weight="700">Discover jobs</text>
+    <circle cx="93" cy="173" r="4" fill="#AAA3B9"/>
+    <text x="105" y="177" fill="#7E788C" font-family="Arial, sans-serif" font-size="10">Applications</text>
+    <circle cx="93" cy="213" r="4" fill="#AAA3B9"/>
+    <text x="105" y="217" fill="#7E788C" font-family="Arial, sans-serif" font-size="10">Saved jobs</text>
+    <circle cx="93" cy="253" r="4" fill="#AAA3B9"/>
+    <text x="105" y="257" fill="#7E788C" font-family="Arial, sans-serif" font-size="10">My profile</text>
+    <path d="M78 282h118" stroke="#ECE9F2"/>
+    <text x="80" y="308" fill="#A39DAF" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="1">YOUR JOURNEY</text>
+    <circle cx="93" cy="333" r="4" fill="#AAA3B9"/>
+    <text x="105" y="337" fill="#7E788C" font-family="Arial, sans-serif" font-size="10">Career tips</text>
+    <rect x="78" y="403" width="120" height="34" rx="9" fill="#F0ECFB"/>
+    <circle cx="96" cy="420" r="10" fill="#DFD7F5"/>
+    <circle cx="96" cy="417" r="3" fill="#816AC0"/>
+    <path d="M90 425c1-4 11-4 12 0" stroke="#816AC0" stroke-linecap="round" stroke-width="1.2"/>
+    <text x="112" y="418" fill="#51456F" font-family="Arial, sans-serif" font-size="8" font-weight="700">STUDENT</text>
+    <text x="112" y="429" fill="#A098B1" font-family="Arial, sans-serif" font-size="7">Your profile</text>
+
+    <text x="246" y="76" fill="#8C829F" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1">YOUR NEXT STEP STARTS HERE</text>
+    <text x="246" y="107" fill="#302746" font-family="Arial, sans-serif" font-size="22" font-weight="700">Find a role that fits.</text>
+    <circle cx="693" cy="74" r="16" fill="#F3F0FA"/>
+    <path d="M687 74h12m-6-6v12" stroke="#775DCA" stroke-linecap="round" stroke-width="1.5"/>
+
+    <rect x="246" y="125" width="443" height="43" rx="10" fill="#F8F7FC" stroke="#ECE9F4"/>
+    <circle cx="266" cy="146" r="5" stroke="#8E85A0" stroke-width="1.3"/>
+    <path d="m270 150 4 4" stroke="#8E85A0" stroke-linecap="round" stroke-width="1.3"/>
+    <text x="283" y="150" fill="#948DA0" font-family="Arial, sans-serif" font-size="9">Job title or keyword</text>
+    <path d="M444 135v23" stroke="#E7E3EF"/>
+    <circle cx="465" cy="146" r="5" stroke="#8E85A0" stroke-width="1.2"/>
+    <path d="M461 146h8m-4-4v8" stroke="#8E85A0" stroke-width="1"/>
+    <text x="480" y="150" fill="#948DA0" font-family="Arial, sans-serif" font-size="9">Location</text>
+    <rect x="601" y="133" width="76" height="27" rx="7" fill="#7455D0"/>
+    <text x="620" y="150" fill="#fff" font-family="Arial, sans-serif" font-size="9" font-weight="700">Search</text>
+
+    <text x="247" y="195" fill="#342A49" font-family="Arial, sans-serif" font-size="12" font-weight="700">Recommended for you</text>
+    <text x="638" y="195" fill="#8068CB" font-family="Arial, sans-serif" font-size="8" font-weight="700">VIEW ALL</text>
+    <rect x="246" y="208" width="443" height="92" rx="11" fill="#fff" stroke="#ECE9F4"/>
+    <rect x="261" y="223" width="42" height="42" rx="11" fill="#F1EDFC"/>
+    <path d="M273 249v-14h7v14m3 0v-9h7v9m-19 0h19" stroke="#8166CF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+    <text x="315" y="229" fill="#443858" font-family="Arial, sans-serif" font-size="10" font-weight="700">Frontend Developer</text>
+    <text x="315" y="245" fill="#90879F" font-family="Arial, sans-serif" font-size="8">Brightside Studio · Internship</text>
+    <rect x="315" y="257" width="48" height="18" rx="6" fill="#F3F0FA"/>
+    <text x="326" y="269" fill="#7864B6" font-family="Arial, sans-serif" font-size="7" font-weight="600">React</text>
+    <rect x="369" y="257" width="53" height="18" rx="6" fill="#F3F0FA"/>
+    <text x="381" y="269" fill="#7864B6" font-family="Arial, sans-serif" font-size="7" font-weight="600">Remote</text>
+    <rect x="602" y="224" width="71" height="25" rx="7" fill="#7658D4"/>
+    <text x="619" y="240" fill="#fff" font-family="Arial, sans-serif" font-size="8" font-weight="700">View role</text>
+    <path d="M262 286h410" stroke="#F0EDF5"/>
+    <text x="262" y="296" fill="#A49DB0" font-family="Arial, sans-serif" font-size="7">Posted recently</text>
+
+    <rect x="246" y="312" width="443" height="92" rx="11" fill="#fff" stroke="#ECE9F4"/>
+    <rect x="261" y="327" width="42" height="42" rx="11" fill="#EDEBFA"/>
+    <circle cx="282" cy="348" r="11" stroke="#8166CF" stroke-width="1.3"/>
+    <path d="M276 352c2-4 10-4 12 0m-6-5a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" stroke="#8166CF" stroke-linecap="round" stroke-width="1.2"/>
+    <text x="315" y="333" fill="#443858" font-family="Arial, sans-serif" font-size="10" font-weight="700">Product Design Assistant</text>
+    <text x="315" y="349" fill="#90879F" font-family="Arial, sans-serif" font-size="8">Northstar Labs · Part-time</text>
+    <rect x="315" y="361" width="57" height="18" rx="6" fill="#F3F0FA"/>
+    <text x="326" y="373" fill="#7864B6" font-family="Arial, sans-serif" font-size="7" font-weight="600">Design</text>
+    <rect x="378" y="361" width="61" height="18" rx="6" fill="#F3F0FA"/>
+    <text x="390" y="373" fill="#7864B6" font-family="Arial, sans-serif" font-size="7" font-weight="600">Flexible</text>
+    <rect x="602" y="328" width="71" height="25" rx="7" fill="#F1EDFB"/>
+    <text x="619" y="344" fill="#6F55C0" font-family="Arial, sans-serif" font-size="8" font-weight="700">View role</text>
+    <path d="M262 390h410" stroke="#F0EDF5"/>
+    <text x="262" y="400" fill="#A49DB0" font-family="Arial, sans-serif" font-size="7">Added to your feed</text>
+
+    <rect x="246" y="416" width="443" height="24" rx="7" fill="url(#hire-purple)"/>
+    <circle cx="261" cy="428" r="4" fill="#DED5FF"/>
+    <text x="272" y="431" fill="#fff" font-family="Arial, sans-serif" font-size="8" font-weight="600">A fresh start for your career journey</text>
+    <text x="621" y="431" fill="#E7DFFF" font-family="Arial, sans-serif" font-size="7" font-weight="700">HIRESPHERE</text>
+  </g>
 </svg>

@@ -47,12 +47,13 @@ export default function ContactForm(){
   }
 
   return (
-    <form onSubmit={handleSubmit} className="max-w-xl" aria-live="polite">
-      <div className="grid gap-3">
-        <label className="flex flex-col">
-          <span className="text-sm font-medium">Name</span>
+    <form onSubmit={handleSubmit} className="contact-form" aria-live="polite">
+      <div className="form-fields">
+        <label>
+          <span>Name</span>
           <input
-            className="mt-1 px-3 py-2 border rounded-md"
+            className="form-input"
+            type="text"
             value={form.name}
             onChange={e=> setForm({...form, name: e.target.value})}
             aria-invalid={!!errors.name}
@@ -61,10 +62,11 @@ export default function ContactForm(){
           {errors.name && <span id="name-error" className="text-sm text-red-600">{errors.name}</span>}
         </label>
 
-        <label className="flex flex-col">
-          <span className="text-sm font-medium">Email</span>
+        <label>
+          <span>Email</span>
           <input
-            className="mt-1 px-3 py-2 border rounded-md"
+            className="form-input"
+            type="email"
             value={form.email}
             onChange={e=> setForm({...form, email: e.target.value})}
             aria-invalid={!!errors.email}
@@ -73,10 +75,10 @@ export default function ContactForm(){
           {errors.email && <span id="email-error" className="text-sm text-red-600">{errors.email}</span>}
         </label>
 
-        <label className="flex flex-col">
-          <span className="text-sm font-medium">Message</span>
+        <label>
+          <span>Message</span>
           <textarea
-            className="mt-1 px-3 py-2 border rounded-md min-h-[120px]"
+            className="form-input form-textarea"
             value={form.message}
             onChange={e=> setForm({...form, message: e.target.value})}
             aria-invalid={!!errors.message}
@@ -85,14 +87,13 @@ export default function ContactForm(){
           {errors.message && <span id="message-error" className="text-sm text-red-600">{errors.message}</span>}
         </label>
 
-        <div className="flex items-center gap-3">
-          <button type="submit" disabled={submitting} className="px-4 py-2 bg-accent text-white rounded-md">
+        <div className="form-actions">
+          <button type="submit" disabled={submitting} className="button button-primary">
             {submitting ? 'Sending…' : 'Send Message'}
           </button>
-          <button type="button" className="px-3 py-2 border rounded-md" onClick={()=> setForm(initial)}>Reset</button>
         </div>
 
-        {success && <div className="text-sm text-green-600">{success}</div>}
+        {success && <div className="form-feedback" role="status">{success}</div>}
       </div>
     </form>
   )

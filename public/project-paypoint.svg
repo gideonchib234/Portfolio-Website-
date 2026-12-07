@@ -1,6 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
-  <rect width="100%" height="100%" fill="#f3f4f6"/>
-  <text x="40" y="60" font-family="sans-serif" font-size="32" fill="#111827">PayPoint — Dashboard</text>
-  <rect x="40" y="90" width="720" height="300" fill="#ffffff" stroke="#e5e7eb"/>
-  <text x="60" y="140" font-size="14" fill="#374151">Expense chart • Transactions • Virtual card</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="pay-bg" x1="30" y1="0" x2="760" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF5FF"/>
+      <stop offset="1" stop-color="#DCEBFF"/>
+    </linearGradient>
+    <linearGradient id="pay-blue" x1="355" y1="98" x2="535" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F91F8"/>
+      <stop offset="1" stop-color="#2869D6"/>
+    </linearGradient>
+    <filter id="pay-shadow" x="30" y="12" width="740" height="476" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="13"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.12 0 0 0 0 0.25 0 0 0 0 0.48 0 0 0 0.14 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="24" fill="url(#pay-bg)"/>
+  <circle cx="723" cy="68" r="52" fill="#D1E2FF"/>
+  <circle cx="69" cy="443" r="63" fill="#D7E7FC"/>
+  <g filter="url(#pay-shadow)">
+    <rect x="57" y="37" width="686" height="420" rx="19" fill="#fff"/>
+    <path d="M76 37h143v420H76a19 19 0 0 1-19-19V56a19 19 0 0 1 19-19Z" fill="#F8FAFE"/>
+    <path d="M219 37v420" stroke="#E8EEF7"/>
+
+    <rect x="79" y="61" width="28" height="28" rx="9" fill="#3279E6"/>
+    <path d="M87 70h12v10H87z" stroke="#fff" stroke-linejoin="round" stroke-width="1.5"/>
+    <path d="M90 73h6m-6 3h4" stroke="#fff" stroke-linecap="round" stroke-width="1"/>
+    <text x="116" y="80" fill="#172C4A" font-family="Arial, sans-serif" font-size="16" font-weight="700">PayPoint</text>
+
+    <rect x="76" y="112" width="124" height="34" rx="9" fill="#E8F1FF"/>
+    <circle cx="93" cy="129" r="4" fill="#3479E5"/>
+    <text x="105" y="133" fill="#2B65B8" font-family="Arial, sans-serif" font-size="10" font-weight="700">Overview</text>
+    <circle cx="93" cy="173" r="4" fill="#A2B0C4"/>
+    <text x="105" y="177" fill="#738198" font-family="Arial, sans-serif" font-size="10">Transactions</text>
+    <circle cx="93" cy="213" r="4" fill="#A2B0C4"/>
+    <text x="105" y="217" fill="#738198" font-family="Arial, sans-serif" font-size="10">My cards</text>
+    <circle cx="93" cy="253" r="4" fill="#A2B0C4"/>
+    <text x="105" y="257" fill="#738198" font-family="Arial, sans-serif" font-size="10">Transfers</text>
+    <path d="M78 282h118" stroke="#E7EDF5"/>
+    <text x="80" y="308" fill="#9AA8BB" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="1">ACCOUNT</text>
+    <circle cx="93" cy="333" r="4" fill="#A2B0C4"/>
+    <text x="105" y="337" fill="#738198" font-family="Arial, sans-serif" font-size="10">Settings</text>
+    <rect x="78" y="403" width="120" height="34" rx="9" fill="#EEF4FC"/>
+    <circle cx="96" cy="420" r="10" fill="#D7E6FA"/>
+    <circle cx="96" cy="417" r="3" fill="#6688B8"/>
+    <path d="M90 425c1-4 11-4 12 0" stroke="#6688B8" stroke-linecap="round" stroke-width="1.2"/>
+    <text x="112" y="418" fill="#405676" font-family="Arial, sans-serif" font-size="8" font-weight="700">GIDEON</text>
+    <text x="112" y="429" fill="#91A0B4" font-family="Arial, sans-serif" font-size="7">Personal account</text>
+
+    <text x="246" y="75" fill="#7E8DA2" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1">MONDAY, MAY 12</text>
+    <text x="246" y="105" fill="#1B2F4D" font-family="Arial, sans-serif" font-size="22" font-weight="700">Your money at a glance</text>
+    <circle cx="693" cy="73" r="16" fill="#F0F5FC"/>
+    <path d="M688 73h10m-5-5v10" stroke="#57769E" stroke-linecap="round" stroke-width="1.5"/>
+
+    <rect x="246" y="125" width="216" height="108" rx="12" fill="url(#pay-blue)"/>
+    <text x="263" y="151" fill="#D9E8FF" font-family="Arial, sans-serif" font-size="9" font-weight="600">TOTAL BALANCE</text>
+    <text x="263" y="183" fill="#fff" font-family="Arial, sans-serif" font-size="25" font-weight="700">$2,480.00</text>
+    <rect x="263" y="198" width="74" height="20" rx="6" fill="#FFFFFF" fill-opacity=".17"/>
+    <text x="274" y="211" fill="#fff" font-family="Arial, sans-serif" font-size="8" font-weight="600">View details</text>
+    <circle cx="431" cy="151" r="14" fill="#fff" fill-opacity=".16"/>
+    <path d="M426 151h10m-5-5v10" stroke="#fff" stroke-linecap="round" stroke-width="1.5"/>
+
+    <rect x="475" y="125" width="214" height="108" rx="12" fill="#F8FAFE" stroke="#EAF0F8"/>
+    <text x="493" y="151" fill="#8997AA" font-family="Arial, sans-serif" font-size="9" font-weight="600">MONTHLY SPENDING</text>
+    <text x="493" y="177" fill="#223955" font-family="Arial, sans-serif" font-size="19" font-weight="700">$684.20</text>
+    <path d="M494 208c16-16 23-5 35-17s19 8 31-4 22 5 34-7 21 3 38-15 26 4 41-10" stroke="#4F8CE8" stroke-linecap="round" stroke-width="2.5"/>
+    <path d="M494 211h181" stroke="#E4ECF6" stroke-width="1"/>
+
+    <text x="247" y="261" fill="#2B3E58" font-family="Arial, sans-serif" font-size="12" font-weight="700">Recent activity</text>
+    <text x="638" y="261" fill="#5686CE" font-family="Arial, sans-serif" font-size="8" font-weight="700">SEE ALL</text>
+    <rect x="246" y="274" width="277" height="163" rx="11" fill="#FBFCFE" stroke="#EDF1F7"/>
+    <circle cx="270" cy="302" r="12" fill="#E8F1FF"/>
+    <path d="M266 302h8m-4-4v8" stroke="#4382E1" stroke-linecap="round" stroke-width="1.3"/>
+    <text x="290" y="299" fill="#32445E" font-family="Arial, sans-serif" font-size="9" font-weight="700">Monthly transfer</text>
+    <text x="290" y="312" fill="#9AA6B5" font-family="Arial, sans-serif" font-size="7">Today, 9:41 AM</text>
+    <text x="470" y="306" text-anchor="end" fill="#2D4059" font-family="Arial, sans-serif" font-size="9" font-weight="700">− $120.00</text>
+    <path d="M260 326h249" stroke="#EEF2F7"/>
+    <circle cx="270" cy="351" r="12" fill="#E7F5EE"/>
+    <path d="M266 351h8m-4-4v8" stroke="#45A078" stroke-linecap="round" stroke-width="1.3"/>
+    <text x="290" y="348" fill="#32445E" font-family="Arial, sans-serif" font-size="9" font-weight="700">Incoming payment</text>
+    <text x="290" y="361" fill="#9AA6B5" font-family="Arial, sans-serif" font-size="7">Yesterday, 2:16 PM</text>
+    <text x="470" y="355" text-anchor="end" fill="#398964" font-family="Arial, sans-serif" font-size="9" font-weight="700">+ $250.00</text>
+    <path d="M260 375h249" stroke="#EEF2F7"/>
+    <circle cx="270" cy="400" r="12" fill="#FFF2E5"/>
+    <circle cx="270" cy="400" r="4" stroke="#D89247" stroke-width="1.2"/>
+    <text x="290" y="397" fill="#32445E" font-family="Arial, sans-serif" font-size="9" font-weight="700">Coffee shop</text>
+    <text x="290" y="410" fill="#9AA6B5" font-family="Arial, sans-serif" font-size="7">Yesterday, 8:05 AM</text>
+    <text x="470" y="404" text-anchor="end" fill="#2D4059" font-family="Arial, sans-serif" font-size="9" font-weight="700">− $8.50</text>
+
+    <rect x="537" y="274" width="152" height="163" rx="11" fill="#F5F8FD" stroke="#EAF0F8"/>
+    <text x="552" y="297" fill="#31445F" font-family="Arial, sans-serif" font-size="10" font-weight="700">Your virtual card</text>
+    <rect x="552" y="311" width="122" height="76" rx="9" fill="#233F69"/>
+    <circle cx="655" cy="328" r="15" fill="#72A6F4" fill-opacity=".6"/>
+    <circle cx="642" cy="328" r="15" fill="#9BC1F8" fill-opacity=".7"/>
+    <text x="564" y="334" fill="#D9E8FF" font-family="Arial, sans-serif" font-size="7" font-weight="700">PAYPOINT</text>
+    <text x="564" y="366" fill="#fff" font-family="Arial, sans-serif" font-size="8" letter-spacing="1">••••  ••••  ••••  2048</text>
+    <text x="553" y="408" fill="#8493A8" font-family="Arial, sans-serif" font-size="7">CARD STATUS</text>
+    <circle cx="557" cy="424" r="3" fill="#52B589"/>
+    <text x="565" y="427" fill="#4B617D" font-family="Arial, sans-serif" font-size="8" font-weight="600">Active</text>
+    <text x="641" y="427" fill="#5486CE" font-family="Arial, sans-serif" font-size="8" font-weight="700">Manage</text>
+  </g>
 </svg>

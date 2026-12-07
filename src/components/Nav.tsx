@@ -3,52 +3,59 @@ import { Link } from 'react-router-dom'
 
 export default function Nav() {
   const [open, setOpen] = React.useState(false)
-  const [dark, setDark] = React.useState(() =>
-    typeof window !== 'undefined' ? !!document.documentElement.classList.contains('dark') : false
-  )
+  const [dark, setDark] = React.useState(() => localStorage.getItem('theme') === 'dark')
 
   React.useEffect(() => {
-    if (dark) document.documentElement.classList.add('dark')
-    else document.documentElement.classList.remove('dark')
+    document.documentElement.classList.toggle('dark', dark)
     localStorage.setItem('theme', dark ? 'dark' : 'light')
   }, [dark])
 
   return (
-    <header className="sticky top-0 backdrop-blur bg-white/60 dark:bg-gray-900/60 border-b border-gray-200 dark:border-gray-800 z-40">
-      <div className="container mx-auto px-6 py-4 flex items-center justify-between">
-        <div className="flex items-center gap-4">
-          <Link to="/" className="font-semibold text-xl">
-            Ugwu Gideon
-          </Link>
-        </div>
-        <nav className="hidden md:flex items-center gap-6">
-          <Link to="/about" className="hover:underline">About</Link>
-          <Link to="/skills" className="hover:underline">Skills</Link>
-          <Link to="/projects" className="hover:underline">Projects</Link>
-          <Link to="/experience" className="hover:underline">Experience</Link>
-          <a href="https://github.com/gideonchib234" target="_blank" rel="noreferrer" className="hover:underline">GitHub</a>
-          <a href="https://www.linkedin.com/in/ugwu-gideon-82441b254/" target="_blank" rel="noreferrer" className="hover:underline">LinkedIn</a>
-          <button onClick={() => setDark(!dark)} aria-label="Toggle theme" className="ml-2 px-3 py-1 rounded-md border">
-            {dark ? 'Light' : 'Dark'}
-          </button>
-          <a href="/resume.pdf" download className="ml-3 inline-block bg-accent text-white px-4 py-2 rounded-md">Resume</a>
+    <header className="site-header">
+      <div className="content-width nav-inner">
+        <Link to="/" className="brand" aria-label="Ugwu Gideon home" onClick={() => setOpen(false)}>
+          <span className="brand-mark">G</span>
+          <span>Ugwu Gideon<span className="brand-period">.</span></span>
+        </Link>
+        <nav className="desktop-nav" aria-label="Main navigation">
+          <Link to="/about">About</Link>
+          <Link to="/projects">Projects</Link>
+          <Link to="/skills">Skills</Link>
+          <Link to="/experience">Experience</Link>
+          <Link to="/contact" className="nav-contact">Let’s talk <span aria-hidden="true">↗</span></Link>
         </nav>
-
-        <div className="md:hidden flex items-center">
-          <button onClick={() => setDark(!dark)} className="p-2 mr-2 border rounded">{dark ? 'Light' : 'Dark'}</button>
-          <button onClick={() => setOpen(!open)} aria-label="Open menu" className="p-2 border rounded">☰</button>
+        <div className="nav-actions">
+          <button
+            type="button"
+            className="theme-toggle"
+            onClick={() => setDark(!dark)}
+            aria-label={`Switch to ${dark ? 'light' : 'dark'} mode`}
+            title={`Switch to ${dark ? 'light' : 'dark'} mode`}
+          >
+            <span aria-hidden="true">{dark ? '☀' : '☾'}</span>
+            <span>{dark ? 'Light' : 'Dark'}</span>
+          </button>
+          <button
+            type="button"
+            className="menu-toggle"
+            onClick={() => setOpen(!open)}
+            aria-label={open ? 'Close menu' : 'Open menu'}
+            aria-expanded={open}
+          >
+            <span />
+            <span />
+          </button>
         </div>
       </div>
       {open && (
-        <div className="md:hidden border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900">
-          <div className="container mx-auto px-6 py-4 flex flex-col gap-3">
-            <Link to="/about">About</Link>
-            <Link to="/skills">Skills</Link>
-            <Link to="/projects">Projects</Link>
-            <Link to="/experience">Experience</Link>
-            <Link to="/contact">Contact</Link>
-          </div>
-        </div>
+        <nav className="mobile-nav" aria-label="Mobile navigation">
+          <Link to="/about" onClick={() => setOpen(false)}>About</Link>
+          <Link to="/projects" onClick={() => setOpen(false)}>Projects</Link>
+          <Link to="/skills" onClick={() => setOpen(false)}>Skills</Link>
+          <Link to="/experience" onClick={() => setOpen(false)}>Experience</Link>
+          <Link to="/contact" onClick={() => setOpen(false)}>Contact</Link>
+          <a href="/resume.pdf" download onClick={() => setOpen(false)}>Download resume</a>
+        </nav>
       )}
     </header>
   )
